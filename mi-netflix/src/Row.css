@@ -1,0 +1,51 @@
+/* Contenedor de la fila completa */
+.row {
+  margin-left: 20px;
+  color: white;
+}
+
+/* Contenedor de los posters con scroll horizontal */
+.row__posters {
+  display: flex;
+  overflow-y: hidden;
+  overflow-x: scroll;
+  padding: 20px;
+}
+
+/* Ocultar la barra de scroll en todos los navegadores */
+.row__posters::-webkit-scrollbar {
+  display: none;
+}
+
+/* Estilo de cada poster individual */
+.row__poster {
+  object-fit: contain;
+  width: 100%;
+  max-height: 250px; /* Tamaño estándar */
+  margin-right: 10px;
+  transition: transform 450ms; /* Animación suave al agrandarse */
+  cursor: pointer; /* Cambia el cursor a una mano para indicar que es clicable */
+}
+
+/* Efecto al pasar el mouse por encima del poster */
+.row__poster:hover {
+  transform: scale(1.09); /* Se agranda un poco */
+  opacity: 1;
+}
+
+/* Estilo para los posters de "Originales de Netflix" (opcional: los hace más grandes) */
+.row__posterLarge {
+  max-height: 350px;
+}
+
+.row__posterLarge:hover {
+  transform: scale(1.1);
+}
+
+/* Estilo para el reproductor de video de YouTube que aparece al hacer clic */
+iframe {
+  width: 100%;
+  margin-top: 20px;
+  border-top: 3px solid #E50914; /* Línea roja superior estilo Netflix */
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.9); /* Sombra para dar profundidad */
+}
